@@ -1,0 +1,27 @@
+meta {
+  name: News Articles
+  type: http
+  seq: 2
+}
+
+get {
+  url: https://newsapi.org/v2/everything?q=tesla&from=2025-01-14ortBy=publishedAt
+  body: none
+  auth: apikey
+}
+
+params:query {
+  q: tesla
+  from: 2025-01-14ortBy=publishedAt
+}
+
+auth:apikey {
+  key: apiKey
+  value: {{news-api-key}}
+  placement: queryparams
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

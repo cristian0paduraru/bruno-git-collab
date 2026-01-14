@@ -1,0 +1,23 @@
+meta {
+  name: Data Debugging
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{base-url}}
+  body: none
+  auth: inherit
+}
+
+script:pre-request {
+  req.setBody({
+    "name": "Bruno Starter Guide",
+    "task id": "04"
+  })
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
